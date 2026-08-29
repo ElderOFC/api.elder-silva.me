@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/v1/:match*", "destination": "/api/v1/:match*" },
+    { "source": "/health", "destination": "/api/v1/health" }
+  ],
+  "functions": {
+    "api/v1/*.js": {
+      "maxDuration": 10
+    }
+  }
+}

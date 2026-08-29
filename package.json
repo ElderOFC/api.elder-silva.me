@@ -1,0 +1,26 @@
+{
+  "name": "api-elder-silva",
+  "version": "1.0.0",
+  "description": "API e Proxy seguro para gerenciar tokens e servicos de Elder Silva",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "api",
+    "github-proxy",
+    "serverless",
+    "vercel"
+  ],
+  "author": "Elder Silva",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
